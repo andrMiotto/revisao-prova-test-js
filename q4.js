@@ -44,12 +44,16 @@ function somaFibonacciPares() {
         let proximo = a + b;
         a = b;
         b = proximo;
+
+
     }
+    console.log(soma);
+    return soma;
 }
 
 
 
-
+somaFibonacciPares();
 module.exports = somaFibonacciPares;
 
 

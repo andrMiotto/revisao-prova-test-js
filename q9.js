@@ -41,3 +41,29 @@
  * - A função seja exportada com module.exports
  */
 
+function criarEstudante() {
+    const estudante = {
+        nome: "",
+        idade: 0,
+        nota1: 0,
+        nota2: 0,
+        nota3: 0,
+        media() {
+            return (this.nota1 + this.nota2 + this.nota3) / 3;
+        },
+
+        situacao() {
+
+            if (this.media() >= 7) {
+                return "Aprovado";
+            } else {
+                return "Reprovado";
+
+            }
+
+        }
+    };
+
+    return estudante;
+}
+module.exports = criarEstudante;

@@ -56,4 +56,31 @@
  * - A função seja exportada com module.exports
  */
 
+function manipulacaoObjeto() {
 
+    const livro = {
+        titulo: "O Alquimista",
+        autor: "Paulo Coelho",
+        anoPublicacao: 1988,
+        getIdade() {
+            return new Date().getFullYear() - this.anoPublicacao;
+        },
+        getDescricao() {
+            return `O livro "${this.titulo}" foi escrito por "${this.autor}" e publicado em "${this.anoPublicacao}".`;
+        }
+    }
+
+
+    console.log(livro.titulo);
+
+
+    livro.anoPublicacao = 1992;
+
+    console.log(livro.anoPublicacao);
+
+    livro.editora = "Rocco"
+
+    return livro;
+}
+manipulacaoObjeto();
+module.exports = manipulacaoObjeto;

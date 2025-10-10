@@ -29,3 +29,27 @@
  * - Use métodos como filter(), includes(), ou Set para implementar
  * - A função seja exportada com module.exports
  */
+
+var array1 = [1, 2, 3, 4, 5, 10, 15, 16];
+var array2 = [3, 4, 5, 6, 7, 15, 24];
+
+function elementosComuns(array1, array2) {
+
+
+
+    comuns = [];
+
+    for (const numero of array1) {
+        if (array2.includes(numero)) {
+            comuns.push(numero);
+        }
+    }
+
+    return [...new Set(comuns)];
+
+}
+
+
+module.exports = elementosComuns;
+
+

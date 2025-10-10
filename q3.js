@@ -47,14 +47,14 @@
 
 function fizzBuzz() {
 
-    for (const a = 1; a <= 100; a++) {
+    for (let a = 1; a <= 100; a++) {
 
-        if (a % 15 === 0) {
+        if (a % 15 == 0) {
             console.log("FizzBuzz");
-        } else if (a % 5 === 0) {
+        } else if (a % 5 == 0) {
             console.log("Buzz");
 
-        } else if (a % 3 === 0) {
+        } else if (a % 3 == 0) {
             console.log("Fizz");
         } else {
             console.log(a)
@@ -62,9 +62,10 @@ function fizzBuzz() {
 
     }
 
-    module.exports = fizzBuzz;
 
 }
+fizzBuzz();
+module.exports = fizzBuzz;
 
 
 
